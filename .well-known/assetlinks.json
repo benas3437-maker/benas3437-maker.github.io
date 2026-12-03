@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.benas3437maker.kukirincity",
+      "sha256_cert_fingerprints": ["71:DE:54:A1:3F:1C:78:75:F2:CF:D3:84:2C:EA:C0:24:A8:03:05:9F:E0:51:DA:68:D5:73:6D:B7:33:5D:09:E9"]
+    }
+  }
+]
